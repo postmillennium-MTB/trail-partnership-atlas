@@ -185,7 +185,11 @@ A few things in the file are **not** driven by `DATA` and are easy to let drift:
 
 ## License
 
-The page and this repository are licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), the same license as the Trail Advocacy Atlas (full text in `LICENSE`). Every edit and rebuild must keep: the `Required Notice:` line at the top of `LICENSE`; the `(c) / SPDX` comment right after the doctype in `index.html`; and the visible license line at the bottom of the page. Do not remove, reword or hide them. Third-party material keeps its own license and notices: the Census Bureau figures are public data, and the studies cited in the write-up remain the property of their authors. The copyright holder decides any change to the license.
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Earlier copies: versions of this repository published before this notice were offered under the PolyForm Noncommercial License 1.0.0. Copies already obtained under that license keep the rights it gave them.
+
+Every edit and rebuild must keep: that notice at the top of `LICENSE`; the © comment right after the doctype in `index.html`; and the visible rights line at the bottom of the page. Do not remove, reword or hide them. Third-party material keeps its own license and notices: the Census Bureau figures are public data, and the studies cited in the write-up remain the property of their authors. The copyright holder decides any change to the license.
 
 ---
 
